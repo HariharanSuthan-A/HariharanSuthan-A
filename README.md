@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · hariharansuthan-a</sub></p>
 <h1>Hariharan.A</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>AI</h2>
 <p>B.Tech AI|DS student. Exploring and learning AI agents and intrested in building GenAI applications</p>
 <p><strong>● Building and sharing work in public</strong></p>
 

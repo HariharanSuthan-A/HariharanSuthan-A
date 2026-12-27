@@ -1,115 +1,85 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · hariharansuthan-a</sub></p>
-<h1>Hariharan.A</h1>
-<h2>AI</h2>
-<p>B.Tech AI|DS student. Exploring and learning AI agents and intrested in building GenAI applications</p>
-<p><strong>● Building and sharing work in public</strong></p>
+# Hi there, I'm Hariharan A 👋
 
-<p><a href="https://github.com/hariharansuthan-a">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/205386964?u=afad6a6f1957eb9a3286c31d37263f90d1d21118&amp;v=4" width="180" alt="Hariharan.A GitHub avatar" />
-</td>
-</tr>
-</table>
+### B.Tech AI & DS Student • Exploring AI Agents & Building GenAI Applications
+
+[![GitHub](https://img.shields.io/badge/GitHub-HariharanSuthan--A-181717?style=for-the-badge&logo=github)](https://github.com/HariharanSuthan-A)
+![Repositories](https://img.shields.io/badge/Public_Repos-25-2ea44f?style=for-the-badge&logo=git)
+![Status](https://img.shields.io/badge/Status-🏹_Focusing-blueviolet?style=for-the-badge)
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>AI engineer · Python ·</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>25 repositories · 4 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>127 contributions · 34 active days</p></td>
-</tr>
-</table>
+## 👨‍💻 About Me
 
-<p><sub>B.Tech AI|DS student. Exploring and learning AI agents and intrested in building GenAI applications</sub></p>
+I'm a **B.Tech Artificial Intelligence & Data Science** student focused on building practical **Generative AI applications**, **AI agents**, and lightweight Python tooling. I enjoy taking ideas from notebooks to working tools—whether that's fine-tuning open-source LLMs, building domain-specific chatbots, or automating developer workflows.
 
-<h2>Proof at a glance</h2>
+- 🔭 **Currently exploring:** Autonomous AI Agents, LLM Engineering, and GenAI workflows
+- 🛠️ **Building with:** Python, Jupyter Notebooks, LangChain, Unsloth, Hugging Face Transformers & YOLO
+- 🌱 **Always learning:** How to make AI systems simpler, faster, and more useful in the real world
+- 🤝 **Open to:** Collaborating on AI/ML projects, open-source tooling, and impactful engineering work
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>25</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>127</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+---
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hariharansuthan-a"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=hariharansuthan-a&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205386964%3Fu%3Dafad6a6f1957eb9a3286c31d37263f90d1d21118%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=hariharansuthan-a&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205386964%3Fu%3Dafad6a6f1957eb9a3286c31d37263f90d1d21118%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Hariharan.A GitHub proof metrics" />
-</picture></a>
-</p>
+## 🚀 Featured Projects
 
-<h2>Selected work</h2>
+| Project | Description | Primary Tech | Highlights |
+| :--- | :--- | :--- | :--- |
+| [**Smolbot**](https://github.com/HariharanSuthan-A/Smolbot) | Personal Telegram AI agent designed for direct, lightweight interaction. | `Python` | ⭐ 1 |
+| [**easy-fine-tuner**](https://github.com/HariharanSuthan-A/easy-fine-tuner) | Python library wrapping **Unsloth** and **Transformers** to simplify fine-tuning open-source LLMs. | `Jupyter Notebook` | ⭐ 1 |
+| [**Medical-screening-analysis**](https://github.com/HariharanSuthan-A/Medical-screening-analysis) | Medical image analysis chatbot built with **LangChain** to assist doctors. | `Jupyter Notebook` | Healthcare AI |
+| [**Github-readme-generator**](https://github.com/HariharanSuthan-A/Github-readme-generator) | Python script that generates structured `README.md` files from GitHub repository files and hosted URLs. | `Python` | Dev Tooling |
+| [**Datatool**](https://github.com/HariharanSuthan-A/Datatool) | Lightweight Python library built for quick and clean data analysis. | `Python` | Data Science |
+| [**Bike-LP-Detector-**](https://github.com/HariharanSuthan-A/Bike-LP-Detector-) | Indian vehicle and license plate detection model built with **YOLO**. | `Computer Vision` | Object Detection |
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=hariharansuthan-a&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205386964%3Fu%3Dafad6a6f1957eb9a3286c31d37263f90d1d21118%26v%3D4&repos=hariharansuthan-a%2FSmolbot%2Chariharansuthan-a%2FMedical-screening-analysis%2Chariharansuthan-a%2FGithub-readme-generator%2Chariharansuthan-a%2Feasy-fine-tuner&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=hariharansuthan-a&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205386964%3Fu%3Dafad6a6f1957eb9a3286c31d37263f90d1d21118%26v%3D4&repos=hariharansuthan-a%2FSmolbot%2Chariharansuthan-a%2FMedical-screening-analysis%2Chariharansuthan-a%2FGithub-readme-generator%2Chariharansuthan-a%2Feasy-fine-tuner&v=recruiter-projects-1&mode=dark" width="100%" alt="Hariharan.A selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/HariharanSuthan-A/Smolbot">Smolbot</a></h3>
-<p>Personal telegram AI agent</p>
-<p><sub>Python · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/HariharanSuthan-A/Smolbot">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/HariharanSuthan-A/Medical-screening-analysis">Medical-screening-analysis</a></h3><p>Medical image analysis chatbot built with langchain to assist with doctors</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/HariharanSuthan-A/Github-readme-generator">Github-readme-generator</a></h3><p>Python script that generates GitHub readme.md file by GitHub repository files and hosted url</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/HariharanSuthan-A/easy-fine-tuner">easy-fine-tuner</a></h3><p>A python library , wrapped unsloth and transformers making easy fine tuning open-source LLM's</p><p><sub>Jupyter Notebook · ⭐ 1</sub></p></td>
-</tr>
-</table>
+## 🧰 Tech Stack & Languages
 
-<h2>Technical toolkit</h2>
+### Core Languages
+![Python](https://img.shields.io/badge/Python-19%25-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-44%25-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-11%25-E34F26?style=flat-square&logo=html5&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-9%25-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-5%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=hariharansuthan-a&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205386964%3Fu%3Dafad6a6f1957eb9a3286c31d37263f90d1d21118%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=hariharansuthan-a&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205386964%3Fu%3Dafad6a6f1957eb9a3286c31d37263f90d1d21118%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Hariharan.A technology stack" />
-</picture>
-</p>
+### Familiarity 
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Unsloth](https://img.shields.io/badge/Unsloth-LLM_Fine--Tuning-00A67E?style=flat-square)
+![YOLO](https://img.shields.io/badge/YOLO-Computer_Vision-00FFFF?style=flat-square)
+![Telegram Bot](https://img.shields.io/badge/Telegram-AI_Agents-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>44% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>19% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>11% of public code</sub></td>
-<td width="20%" align="center"><strong>PHP</strong><br /><sub>9% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>5% of public code</sub></td>
-</tr>
-</table>
+---
 
-<h2>Consistency signal</h2>
+## 📊 GitHub Analytics
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=hariharansuthan-a&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205386964%3Fu%3Dafad6a6f1957eb9a3286c31d37263f90d1d21118%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=hariharansuthan-a&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205386964%3Fu%3Dafad6a6f1957eb9a3286c31d37263f90d1d21118%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Hariharan.A contribution activity" />
-</picture>
-</p>
+<div align="center">
 
-<hr />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=HariharanSuthan-A&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Hariharan's GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HariharanSuthan-A&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/hariharansuthan-a">GitHub</a></td>
-</tr>
-</table>
+<br/>
 
-<p align="center"><sub>Hariharan.A · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hariharansuthan-a">GitSkins</a></sub></p>
+<img src="https://streak-stats.demolab.com?user=HariharanSuthan-A&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 📫 Let's Connect
+
+If you're working on AI agents, open-source LLM tooling, or interesting GenAI applications, feel free to reach out or explore my repositories!
+
+<div align="center">
+
+[![GitHub Profile](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/HariharanSuthan-A)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hari-haran-b51855320?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hariharansuthan05@gmail.com)
+
+
+</div>
+ 

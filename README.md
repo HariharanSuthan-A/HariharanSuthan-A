@@ -27,12 +27,12 @@ I'm a **B.Tech Artificial Intelligence & Data Science** student focused on build
 
 | Project | Description | Primary Tech | Highlights |
 | :--- | :--- | :--- | :--- |
+| [**Valli-AI**](https://github.com/HariharanSuthan-A/valli-ai) | Multi-lingual conversational voice agent for creating awareness about govt schemes and benefits for rural people [ta,en,malayalam,hindi,kannada]. | `Python` | 
 | [**Smolbot**](https://github.com/HariharanSuthan-A/Smolbot) | Personal Telegram AI agent designed for direct, lightweight interaction. | `Python` | ⭐ 1 |
+| [**AI-Cpanel**](https://github.com/HariharanSuthan-A/ai-cpanel) | AI-CPanel is a small native desktop service connection manager supports windows, macOS and linux. | `Python` |
 | [**easy-fine-tuner**](https://github.com/HariharanSuthan-A/easy-fine-tuner) | Python library wrapping **Unsloth** and **Transformers** to simplify fine-tuning open-source LLMs. | `Jupyter Notebook` | ⭐ 1 |
 | [**Medical-screening-analysis**](https://github.com/HariharanSuthan-A/Medical-screening-analysis) | Medical image analysis chatbot built with **LangChain** to assist doctors. | `Jupyter Notebook` | Healthcare AI |
-| [**Github-readme-generator**](https://github.com/HariharanSuthan-A/Github-readme-generator) | Python script that generates structured `README.md` files from GitHub repository files and hosted URLs. | `Python` | Dev Tooling |
-| [**Datatool**](https://github.com/HariharanSuthan-A/Datatool) | Lightweight Python library built for quick and clean data analysis. | `Python` | Data Science |
-| [**Bike-LP-Detector-**](https://github.com/HariharanSuthan-A/Bike-LP-Detector-) | Indian vehicle and license plate detection model built with **YOLO**. | `Computer Vision` | Object Detection |
+
 
 ---
 
